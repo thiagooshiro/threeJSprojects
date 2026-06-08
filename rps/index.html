@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pedra Papel Tesoura</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <main class="container">
+        <h1 class="container__title">Pedra, Papel e Tesoura</h1>
+
+        <section class="scoreboard">
+          <div class="score player">Você: <span id="player-score">0</span></div>
+          <div class="score computer">Computador: <span id="computer-score">0</span></div>
+        </section>
+
+        <section class="choices">
+          <button class="choice" data-choice="rock">Pedra</button>
+          <button class="choice" data-choice="paper">Papel</button>
+          <button class="choice" data-choice="scissors">Tesoura</button>
+        </section>
+
+        <section class="result">
+          <p id="result-text">Escolha sua jogada para começar.</p>
+          <button id="reset-btn" class="reset">Reiniciar placar</button>
+        </section>
+      </main>
+    </div>
+    <script src="./scripts/main.js"></script>
+  </body>
+</html>

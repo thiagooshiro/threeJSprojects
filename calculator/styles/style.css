@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 400px;
+}
+
+.container__title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  color: #fff;
+  text-align: center;
+}
+
+.calculator {
+  background-color: #1a1a2e;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.calculator__display {
+  width: 100%;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #0f3460;
+  border: 2px solid #667eea;
+  border-radius: 8px;
+  font-size: 32px;
+  color: #fff;
+  text-align: right;
+  font-weight: 500;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.calculator__display:focus {
+  border-color: #764ba2;
+}
+
+.calculator__buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.calculator__button {
+  padding: 20px;
+  background-color: #0f3460;
+  color: #fff;
+  border: 2px solid #667eea;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.calculator__button:hover {
+  background-color: #16213e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.calculator__button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(102, 126, 234, 0.4);
+}
+
+.calculator__button--operator {
+  background-color: #667eea;
+  border-color: #667eea;
+  color: #fff;
+}
+
+.calculator__button--operator:hover {
+  background-color: #5568d3;
+}
+
+.calculator__button--clear {
+  background-color: #e74c3c;
+  border-color: #e74c3c;
+  color: #fff;
+  grid-column: span 2;
+}
+
+.calculator__button--clear:hover {
+  background-color: #c0392b;
+}
+
+.calculator__button--equals {
+  background-color: #27ae60;
+  border-color: #27ae60;
+  color: #fff;
+  grid-column: span 2;
+  font-size: 24px;
+}
+
+.calculator__button--equals:hover {
+  background-color: #229954;
+}
+
+.calculator__button--decimal {
+  background-color: #667eea;
+  border-color: #667eea;
+}
+
+.calculator__button--decimal:hover {
+  background-color: #5568d3;
+}
